@@ -121,3 +121,52 @@ Understand how Network Address Translation (NAT) works on Palo Alto firewalls to
 ### Lab Status
 NAT concepts and configuration examples documented for learning purposes.
 
+
+---
+
+## 🔬 Lab 04 – Palo Alto Static Routing and Traffic Flow
+
+### Objective
+Understand how Palo Alto firewalls use routing tables to forward traffic between different networks.
+
+### Concepts Covered
+- Virtual Routers
+- Static Route Configuration
+- Default Route (0.0.0.0/0)
+- Destination-Based Routing
+- Next-Hop Configuration
+- Routing Table
+- Traffic Flow Through Firewall Interfaces
+
+### Static Route Example
+
+| Parameter | Configuration |
+|---|---|
+| Virtual Router | default |
+| Destination | 0.0.0.0/0 |
+| Interface | Ethernet1/2 |
+| Next Hop | 203.0.113.1 |
+| Route Type | Static |
+
+### Traffic Flow
+1. A packet enters the firewall through an ingress interface.
+2. The firewall identifies the source and destination zones.
+3. The routing table determines the outgoing interface and next hop.
+4. Security policy determines whether the traffic is permitted.
+5. NAT is applied when a matching NAT rule exists.
+6. The firewall forwards the packet through the egress interface.
+
+### Key Learning
+- Virtual routers maintain routing information.
+- Static routes define paths to destination networks.
+- Default routes forward traffic when no more specific route exists.
+- Routing, NAT and security policies work together to control traffic.
+
+### Lab Environment
+- Platform: Palo Alto Networks Firewall
+- PAN-OS: 10.0
+- Environment: EVE-NG
+
+### Lab Status
+Static routing concepts and traffic flow documented for learning purposes.
+
