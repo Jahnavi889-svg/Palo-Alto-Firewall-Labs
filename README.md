@@ -309,3 +309,56 @@ Understand different firewall deployment modes and how Palo Alto inspects networ
 ### Lab Status
 Virtual Wire and TAP concepts and deployment configurations documented for learning purposes.
 
+
+---
+
+## 🔬 Lab 08 – Security Profiles and Threat Prevention
+
+### Objective
+Understand how Palo Alto security profiles protect networks from malware, spyware, vulnerabilities and malicious websites.
+
+### Concepts Covered
+- Antivirus Profile
+- Anti-Spyware Profile
+- Vulnerability Protection
+- URL Filtering
+- WildFire Analysis
+- Security Profile Groups
+- Applying Security Profiles to Security Policies
+
+### Security Profiles
+
+**1. Antivirus**
+- Detects and prevents known viruses and malware in network traffic.
+
+**2. Anti-Spyware**
+- Detects spyware and suspicious outbound connections.
+- Helps identify command-and-control (C2) traffic.
+
+**3. Vulnerability Protection**
+- Protects systems against known vulnerabilities and exploits.
+
+**4. URL Filtering**
+- Controls access to websites based on URL categories.
+- Helps block malicious or inappropriate websites.
+
+**5. WildFire**
+- Analyzes suspicious files to identify unknown malware and threats.
+
+### Security Profile Groups
+- Combines multiple security profiles into one group.
+- Makes it easier to apply multiple protections to a Security Policy.
+
+### Key Learning
+- Security Policies control which traffic is allowed or denied.
+- Security Profiles inspect allowed traffic for threats.
+- Applying security profiles strengthens firewall protection.
+
+### Lab Environment
+- Platform: Palo Alto Networks Firewall
+- PAN-OS: 10.0
+- Environment: EVE-NG
+
+### Lab Status
+Security Profiles and Threat Prevention concepts reviewed and documented for learning purposes.
+
