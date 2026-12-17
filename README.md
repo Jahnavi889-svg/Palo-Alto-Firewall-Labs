@@ -66,3 +66,58 @@ Understand how Palo Alto security policies control traffic between different sec
 ### Lab Status
 Security policy concepts and configuration example documented for learning purposes.
 
+
+---
+
+## 🔬 Lab 03 – Palo Alto NAT Configuration
+
+### Objective
+Understand how Network Address Translation (NAT) works on Palo Alto firewalls to translate source and destination IP addresses.
+
+### Concepts Covered
+- Network Address Translation (NAT)
+- Source NAT (SNAT)
+- Destination NAT (DNAT)
+- NAT Rules and Rule Matching
+- Original and Translated Packet Addresses
+- Security Policy Considerations
+
+### Source NAT Example
+
+| Parameter | Configuration |
+|---|---|
+| Rule Name | Trust-to-Untrust-SNAT |
+| Source Zone | Trust |
+| Destination Zone | Untrust |
+| Source Address | 192.168.2.0/24 |
+| Destination Address | Any |
+| Translation Type | Dynamic IP and Port |
+| Translated Address | External Interface Address |
+
+**Purpose:** Allows internal users to access external networks using a translated source IP address.
+
+### Destination NAT Example
+
+| Parameter | Configuration |
+|---|---|
+| Rule Name | Untrust-to-DMZ-DNAT |
+| Original Destination | Public IP |
+| Translated Destination | Internal Server IP |
+| Translation Type | Destination Translation |
+
+**Purpose:** Allows external users to access an internal server through a public IP address.
+
+### Key Learning
+- Source NAT translates the source IP address.
+- Destination NAT translates the destination IP address.
+- NAT rules are evaluated based on original packet attributes.
+- Security policies control whether the translated traffic is permitted.
+
+### Lab Environment
+- Platform: Palo Alto Networks Firewall
+- PAN-OS: 10.0
+- Environment: EVE-NG
+
+### Lab Status
+NAT concepts and configuration examples documented for learning purposes.
+
