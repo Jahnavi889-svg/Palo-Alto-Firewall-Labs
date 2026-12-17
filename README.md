@@ -23,3 +23,46 @@ Security zones group network interfaces based on their security purpose. Securit
 ### Lab Status
 Documentation of concepts and lab practice.
 
+
+---
+
+## 🔬 Lab 02 – Palo Alto Security Policy Configuration
+
+### Objective
+Understand how Palo Alto security policies control traffic between different security zones.
+
+### Concepts Covered
+- Source Zone and Destination Zone
+- Source and Destination IP Addresses
+- Application Identification (App-ID)
+- Service and Port Configuration
+- Security Policy Actions (Allow / Deny)
+- Security Policy Rule Evaluation
+
+### Policy Configuration Example
+
+| Parameter | Configuration |
+|---|---|
+| Rule Name | Trust-to-Untrust |
+| Source Zone | Trust |
+| Destination Zone | Untrust |
+| Source Address | 192.168.2.0/24 |
+| Destination Address | Any |
+| Application | Web Browsing |
+| Service | Application Default |
+| Action | Allow |
+
+### Key Learning
+- Palo Alto evaluates traffic against security policy rules.
+- Traffic is matched using zones, addresses, applications and services.
+- App-ID identifies applications regardless of their port when sufficient application information is available.
+- Traffic not explicitly allowed is denied by the default security policy.
+
+### Lab Environment
+- Platform: Palo Alto Networks Firewall
+- PAN-OS: 10.0
+- Environment: EVE-NG
+
+### Lab Status
+Security policy concepts and configuration example documented for learning purposes.
+
