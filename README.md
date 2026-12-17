@@ -170,3 +170,54 @@ Understand how Palo Alto firewalls use routing tables to forward traffic between
 ### Lab Status
 Static routing concepts and traffic flow documented for learning purposes.
 
+
+---
+
+## 🔬 Lab 05 – Palo Alto IPsec VPN and IKE Concepts
+
+### Objective
+Understand how IPsec VPN provides secure communication between two networks over an untrusted network.
+
+### Concepts Covered
+- Site-to-Site IPsec VPN
+- IKEv1 and IKEv2
+- IKE Phase 1 and Phase 2
+- IKE Security Association (IKE SA)
+- IPsec Security Association (IPsec SA)
+- Diffie-Hellman Key Exchange
+- Encryption and Authentication
+- Tunnel Interface Configuration
+
+### IKEv1
+- Main Mode – 6 messages
+- Aggressive Mode – 3 messages
+- Quick Mode – 3 messages
+- Establishes IKE and IPsec security associations.
+
+### IKEv2
+- IKE_SA_INIT – Negotiates security parameters and performs Diffie-Hellman key exchange.
+- IKE_AUTH – Authenticates peers and establishes the first Child SA.
+- CREATE_CHILD_SA – Creates additional Child SAs or rekeys existing SAs.
+
+### IPsec VPN Components
+- IKE Gateway
+- IPsec Tunnel
+- Tunnel Interface
+- Security Zones
+- Routing Configuration
+- Security Policies
+
+### Key Learning
+- IKE establishes and manages secure associations.
+- IPsec protects data traffic using encryption and integrity mechanisms.
+- Child SAs in IKEv2 protect IPsec traffic.
+- Site-to-site VPN securely connects remote networks.
+
+### Lab Environment
+- Platform: Palo Alto Networks Firewall
+- PAN-OS: 10.0
+- Environment: EVE-NG
+
+### Lab Status
+IPsec VPN concepts and configuration components documented for learning purposes.
+
