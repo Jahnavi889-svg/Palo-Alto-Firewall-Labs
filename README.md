@@ -362,3 +362,19 @@ Understand how Palo Alto security profiles protect networks from malware, spywar
 ### Lab Status
 Security Profiles and Threat Prevention concepts reviewed and documented for learning purposes.
 
+
+### 📂 Projects
+
+**Palo Alto Firewall Labs**
+
+A collection of 8 documented labs covering:
+- Firewall Interfaces and Security Zones
+- Security Policies and NAT
+- Static Routing
+- IPsec VPN and IKE
+- High Availability
+- Virtual Wire and TAP
+- Security Profiles and Threat Prevention
+
+🔗 [View Palo Alto Firewall Labs](https://github.com/Jahnavi889-svg/Palo-Alto-Firewall-Labs)
+
