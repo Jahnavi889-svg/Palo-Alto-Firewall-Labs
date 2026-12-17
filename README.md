@@ -270,3 +270,42 @@ Understand how Palo Alto firewalls provide network redundancy using Active/Passi
 ### Lab Status
 Active/Passive HA concepts and lab design documented for learning purposes.
 
+---
+
+## 🔬 Lab 07 – Palo Alto Virtual Wire and TAP Interfaces
+
+### Objective
+Understand different firewall deployment modes and how Palo Alto inspects network traffic.
+
+### Concepts Covered
+- Virtual Wire Deployment
+- TAP Deployment
+- Layer 2 Deployment
+- Layer 3 Deployment
+- Traffic Inspection
+- Interface Pair Configuration
+- Security Zone Mapping
+
+### Virtual Wire
+- Connects two network segments transparently.
+- Does not require Layer 3 IP addressing on the virtual wire interfaces.
+- Allows security policies to inspect and control traffic.
+
+### TAP Mode
+- Monitors network traffic without being inline.
+- Receives mirrored traffic from a network switch.
+- Used for visibility and traffic analysis.
+
+### Key Learning
+- Virtual Wire provides inline traffic inspection.
+- TAP provides passive traffic monitoring.
+- Deployment mode determines how the firewall connects to the network.
+
+### Lab Environment
+- Platform: Palo Alto Networks Firewall
+- PAN-OS: 10.0
+- Environment: EVE-NG
+
+### Lab Status
+Virtual Wire and TAP concepts and deployment configurations documented for learning purposes.
+
