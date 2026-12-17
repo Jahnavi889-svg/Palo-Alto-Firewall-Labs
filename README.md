@@ -221,3 +221,52 @@ Understand how IPsec VPN provides secure communication between two networks over
 ### Lab Status
 IPsec VPN concepts and configuration components documented for learning purposes.
 
+
+---
+
+## 🔬 Lab 06 – Palo Alto High Availability (Active/Passive)
+
+### Objective
+Understand how Palo Alto firewalls provide network redundancy using Active/Passive High Availability.
+
+### Concepts Covered
+- High Availability (HA)
+- Active/Passive Architecture
+- HA1 – Control Link
+- HA2 – Data Link
+- Configuration Synchronization
+- Session Synchronization
+- Device Priority
+- Preemption
+- Failover
+
+### HA Components
+
+| Component | Purpose |
+|---|---|
+| HA1 | Control and heartbeat communication |
+| HA2 | Session and state synchronization |
+| Device Priority | Helps determine the preferred active firewall |
+| Preemption | Allows the preferred device to become active again |
+
+### Active/Passive Working
+1. One firewall operates in Active state.
+2. The other firewall remains in Passive state.
+3. Configuration and session information are synchronized.
+4. If the active firewall fails, the passive firewall takes over.
+5. Network traffic continues through the newly active firewall, subject to the failover design.
+
+### Key Learning
+- HA improves firewall availability.
+- HA1 and HA2 serve different purposes.
+- Device monitoring helps detect failures.
+- Failover reduces service interruption.
+
+### Lab Environment
+- Platform: Palo Alto Networks Firewall
+- PAN-OS: 10.0
+- Environment: EVE-NG
+
+### Lab Status
+Active/Passive HA concepts and lab design documented for learning purposes.
+
